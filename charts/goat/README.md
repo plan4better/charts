@@ -1,5 +1,7 @@
 # GOAT Helm Chart
 
+> **This chart has moved.** Since version 0.5.1 it has been developed and released in the GOAT repository, under [`deploy/helm/goat`](https://github.com/plan4better/goat/tree/main/deploy/helm/goat). This copy is version 0.5.1 and is no longer updated.
+
 Helm chart for deploying GOAT (Geo Open Accessibility Tool) on Kubernetes.
 
 ## Scope (v0.5.1)
